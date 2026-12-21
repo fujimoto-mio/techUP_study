@@ -1,0 +1,36 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<title>Java</title>
+</head>
+<body>
+  <script>
+        let members = ["山田さん", "佐藤さん", "内田さん"];
+
+        console.log("最初に配列の値を表示します。");
+
+        members.forEach(function(name) {
+            console.log(name);
+        });
+
+        while (members.length > 0) {
+            console.log("配列の値を1つ消します。");
+
+            let deleted = members.shift();
+
+            console.log(deleted + "を消しました。");
+
+            if (members.length > 0) {
+                console.log("残りを表示します。");
+
+                members.forEach(function(name) {
+                    console.log(name);
+                });
+            }
+        }
+
+        console.log("データがなくなりました。");
+  </script>
+</body>
+</html>
